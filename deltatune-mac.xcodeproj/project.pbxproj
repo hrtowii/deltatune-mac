@@ -7,17 +7,45 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		C84369BC2FF02EA200AEE56B /* MediaRemoteAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = C84369BB2FF02EA200AEE56B /* MediaRemoteAdapter */; };
-		C88340E42FF0489700942951 /* SkyLightWindow in Frameworks */ = {isa = PBXBuildFile; productRef = C88340E32FF0489700942951 /* SkyLightWindow */; };
+		42090A502FF166B700869583 /* MediaRemoteAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = C84369BB2FF02EA200AEE56B /* MediaRemoteAdapter */; };
+		42090A512FF166B700869583 /* SkyLightWindow in Frameworks */ = {isa = PBXBuildFile; productRef = C88340E32FF0489700942951 /* SkyLightWindow */; };
+		42090A6F2FF1673700869583 /* MediaRemoteAdapter in Embed Frameworks */ = {isa = PBXBuildFile; productRef = C84369BB2FF02EA200AEE56B /* MediaRemoteAdapter */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		42090A702FF1673700869583 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				42090A6F2FF1673700869583 /* MediaRemoteAdapter in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		C84364A82FEFC0C000AEE56B /* deltatune-mac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "deltatune-mac.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		42090A4E2FF165FB00869583 /* Exceptions for "deltatune-mac" folder in "deltatune-mac" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C84364A72FEFC0C000AEE56B /* deltatune-mac */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		C84364AA2FEFC0C000AEE56B /* deltatune-mac */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				42090A4E2FF165FB00869583 /* Exceptions for "deltatune-mac" folder in "deltatune-mac" target */,
+			);
 			path = "deltatune-mac";
 			sourceTree = "<group>";
 		};
@@ -28,8 +56,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C84369BC2FF02EA200AEE56B /* MediaRemoteAdapter in Frameworks */,
-				C88340E42FF0489700942951 /* SkyLightWindow in Frameworks */,
+				42090A512FF166B700869583 /* SkyLightWindow in Frameworks */,
+				42090A502FF166B700869583 /* MediaRemoteAdapter in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -62,6 +90,7 @@
 				C84364A42FEFC0C000AEE56B /* Sources */,
 				C84364A52FEFC0C000AEE56B /* Frameworks */,
 				C84364A62FEFC0C000AEE56B /* Resources */,
+				42090A702FF1673700869583 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -104,8 +133,8 @@
 			mainGroup = C843649F2FEFC0C000AEE56B;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				C84369BA2FF02EA200AEE56B /* XCLocalSwiftPackageReference "../mediaremote-adapter" */,
-				C88340E22FF0489700942951 /* XCLocalSwiftPackageReference "../SkyLightWindow" */,
+				42090A472FF165B500869583 /* XCRemoteSwiftPackageReference "SkyLightWindow" */,
+				42090A4A2FF165C100869583 /* XCRemoteSwiftPackageReference "mediaremote-adapter" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = C84364A92FEFC0C000AEE56B /* Products */;
@@ -263,16 +292,26 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "deltatune-mac/Fonts/Ramche.fnt deltatune-mac/Fonts/MusicTitleFont.fnt deltatune-mac/Fonts/ShinonomeGothic.fnt";
-				DEVELOPMENT_TEAM = XYJG5XT7ZZ;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "deltatune-mac/Info.plist";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -287,6 +326,12 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "saccharine.deltatune-mac";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -301,16 +346,26 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "deltatune-mac/Fonts/Ramche.fnt deltatune-mac/Fonts/MusicTitleFont.fnt deltatune-mac/Fonts/ShinonomeGothic.fnt";
-				DEVELOPMENT_TEAM = XYJG5XT7ZZ;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "deltatune-mac/Info.plist";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -325,6 +380,12 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "saccharine.deltatune-mac";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -357,16 +418,24 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		C84369BA2FF02EA200AEE56B /* XCLocalSwiftPackageReference "../mediaremote-adapter" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = "../mediaremote-adapter";
+/* Begin XCRemoteSwiftPackageReference section */
+		42090A472FF165B500869583 /* XCRemoteSwiftPackageReference "SkyLightWindow" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Lakr233/SkyLightWindow.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
 		};
-		C88340E22FF0489700942951 /* XCLocalSwiftPackageReference "../SkyLightWindow" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../SkyLightWindow;
+		42090A4A2FF165C100869583 /* XCRemoteSwiftPackageReference "mediaremote-adapter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ejbills/mediaremote-adapter";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
 		};
-/* End XCLocalSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		C84369BB2FF02EA200AEE56B /* MediaRemoteAdapter */ = {
