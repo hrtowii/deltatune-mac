@@ -6,3 +6,5 @@
 * deltatune originally from [https://github.com/ToadsworthLP/deltatune](https://github.com/ToadsworthLP/deltatune)
 * credits to toadsworthLP for fonts
 * everything else coded in Swift(UI)
+
+* to build for release, go to product->archive

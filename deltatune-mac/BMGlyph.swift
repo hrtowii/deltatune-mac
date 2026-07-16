@@ -14,7 +14,7 @@ struct BMFont {
     let base: Int
 
     static func load(_ name: String) -> BMFont? {
-        guard let fntURL = Bundle.main.url(forResource: name, withExtension: "fnt"),
+        guard let fntURL = Bundle.init(identifier: "saccharine.deltatune-mac")?.url(forResource: name, withExtension: "fnt"),
               let raw = try? String(contentsOf: fntURL, encoding: .utf8)
         else {
             print("BMFont: could not find \(name).fnt in bundle")
